@@ -9,7 +9,7 @@ import { CallVerificationService } from '../call-verification/call-verification.
 export class OrdersService {
   private readonly logger = new Logger(OrdersService.name);
 
-  // In-memory store for the demo. Swap for Postgres/Mongo before going to
+  // This is In-memory store for the demo. Swap for Postgres/Mongo before going to
   // production - the interface below is small enough to lift out cleanly.
   private readonly orders = new Map<string, Order>();
 

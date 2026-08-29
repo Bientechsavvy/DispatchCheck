@@ -1,6 +1,5 @@
 import { Module } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
-// import { OrdersModule } from './orders/orders.module';
 import { OrdersModule } from './orders/orders.module';
 import { CallVerificationModule } from './call-verification/call-verification.module';
 
